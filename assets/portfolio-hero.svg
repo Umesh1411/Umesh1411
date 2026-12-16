@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Umesh Shinde — Data Science, AI and Machine Learning</title>
+<desc id="desc">A midnight blue and violet gradient banner with a glowing animated network, highlighting data science, AI engineering and software development.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071328"/><stop offset=".55" stop-color="#162653"/><stop offset="1" stop-color="#302164"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#36D7E6"/><stop offset=".48" stop-color="#7CA9FF"/><stop offset="1" stop-color="#D78AFF"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#7977F7" stop-opacity=".36"/><stop offset="1" stop-color="#7977F7" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#80B6FF" stroke-opacity=".075"/></pattern>
+  <clipPath id="clip"><rect x="0" y="0" width="1200" height="330" rx="24"/></clipPath>
+</defs>
+<style>
+  .ring{stroke-dasharray:7 14;animation:dash 11s linear infinite}
+  .pulse{animation:pulse 3.3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  .pulse2{animation-delay:1.2s}.pulse3{animation-delay:2.1s}
+  .signal{animation:signal 3s ease-in-out infinite}.s2{animation-delay:1s}.s3{animation-delay:2s}
+  .orbit{animation:orbit 16s linear infinite;transform-origin:925px 163px}
+  @keyframes dash{to{stroke-dashoffset:-126}}
+  @keyframes pulse{0%,100%{opacity:.65;transform:scale(.85)}50%{opacity:1;transform:scale(1.2)}}
+  @keyframes signal{0%,100%{opacity:.28}50%{opacity:.95}}
+  @keyframes orbit{to{transform:rotate(360deg)}}
+  @media(prefers-reduced-motion:reduce){.ring,.pulse,.signal,.orbit{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="330" fill="url(#bg)"/><rect width="1200" height="330" fill="url(#grid)"/>
+  <ellipse cx="950" cy="160" rx="340" ry="300" fill="url(#halo)"/>
+  <path d="M0 295 Q220 250 450 302 T900 290 T1200 270 V330H0Z" fill="#0A1631" opacity=".65"/>
+  <path d="M0 326H1200" stroke="url(#accent)" stroke-width="8"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="59" y="45" width="263" height="32" rx="16" fill="#183859" stroke="#3BD5E6" stroke-opacity=".75"/>
+    <circle cx="78" cy="61" r="4" fill="#3BD5E6" class="pulse"/>
+    <text x="93" y="67" fill="#9CECF4" font-size="14" letter-spacing="2" font-weight="700">DATA SCIENCE · VIT PUNE</text>
+    <text x="58" y="155" fill="#F9FBFF" font-size="74" font-weight="800" letter-spacing="-1.5">Umesh Shinde</text>
+    <text x="61" y="205" fill="url(#accent)" font-size="29" font-weight="700">Machine Learning · AI Engineering</text>
+    <text x="61" y="244" fill="#BDD0EC" font-size="20">From data to intelligent, accessible systems.</text>
+    <rect x="61" y="270" width="275" height="3" rx="2" fill="url(#accent)"/>
+  </g>
+  <g fill="none" transform="translate(0 0)">
+    <circle cx="925" cy="163" r="119" stroke="#889DFA" stroke-opacity=".37"/>
+    <circle cx="925" cy="163" r="94" stroke="#50DCEC" stroke-opacity=".55" stroke-width="2" class="ring"/>
+    <ellipse cx="925" cy="163" rx="155" ry="69" transform="rotate(-30 925 163)" stroke="#B897FF" stroke-opacity=".65"/>
+    <ellipse cx="925" cy="163" rx="155" ry="69" transform="rotate(30 925 163)" stroke="#51CDE2" stroke-opacity=".65"/>
+    <g stroke-width="2">
+      <path d="M925 163L864 104 813 162 864 223 925 163 985 103 1037 162 985 223 925 163" stroke="#6DBCFB" class="signal"/>
+      <path d="M864 104L985 103 1037 162 864 223 813 162Z" stroke="#CF9AFF" opacity=".44"/>
+      <path d="M864 104L985 223M985 103L864 223M813 162H1037" stroke="#6ADDE8" opacity=".36"/>
+    </g>
+  </g>
+  <g fill="#3BDCE7">
+    <circle cx="864" cy="104" r="7" class="pulse"/><circle cx="813" cy="162" r="6" class="pulse pulse2"/><circle cx="864" cy="223" r="7" class="pulse pulse3"/>
+    <circle cx="925" cy="163" r="14" fill="#F4F9FF" class="pulse"/><circle cx="985" cy="103" r="7" fill="#D5A4FF" class="pulse pulse2"/><circle cx="1037" cy="162" r="6" fill="#B8A1FF" class="pulse pulse3"/><circle cx="985" cy="223" r="7" fill="#D5A4FF" class="pulse"/>
+    <g class="orbit"><circle cx="1044" cy="163" r="6"/><circle cx="806" cy="163" r="5" fill="#D5A4FF"/></g>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2" fill="#C8D6EF">
+    <text x="791" y="307">LEARN</text><text x="902" y="307">BUILD</text><text x="1012" y="307">IMPACT</text>
+  </g>
+</g>
+</svg>
