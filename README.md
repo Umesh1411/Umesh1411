@@ -19,11 +19,11 @@ Vishwakarma Institute of Technology, Pune · B.Tech 2024–2028
 
 ## About me
 
-I'm a computer science undergraduate specializing in data science at Vishwakarma Institute of Technology, Pune. My interests span machine learning, intelligent software systems, financial technology and accessible AI.
+I'm a computer science undergraduate specializing in data science at Vishwakarma Institute of Technology, Pune. My interests span machine learning, deep learning, intelligent software systems, financial technology and accessible AI. My recent coursework and hands-on learning also cover DevOps, mainframe computing, and probability and statistics.
 
 I'm especially interested in building solutions that move from data collection and modeling to a usable application, with clear documentation, reproducible experiments and thoughtful system design.
 
-**Open to internship opportunities:** Data Science · Machine Learning · AI Engineering · Software Engineering
+**Open to internship opportunities:** Data Science · Machine Learning · AI Engineering · Software Engineering · FinTech / Banking Technology
 
 ## Selected projects
 
@@ -41,6 +41,7 @@ I'm especially interested in building solutions that move from data collection a
 
 - Recommendation systems, embeddings and feature engineering
 - Financial risk modeling and explainable machine learning (SHAP)
+- Deep learning, probabilistic reasoning and statistical foundations
 - OCR and computer vision
 - Speech and multilingual AI
 - End-to-end data pipelines, model evaluation and application development
@@ -53,20 +54,36 @@ I'm especially interested in building solutions that move from data collection a
 - [DevOps capstone](https://github.com/Umesh1411/devops-capstone-project): Flask microservice, tests and deployment workflow
 - [CI/CD coursework](https://github.com/Umesh1411/cicd-final-project): GitHub Actions, Tekton pipelines and OpenShift
 - Flutter mobile interfaces, backend APIs, Firebase and relational databases
+- Git and GitHub workflows, Docker containerization, CI/CD fundamentals
 
 </details>
 
 ## Tools & skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 | Area | Technologies |
 | --- | --- |
 | Languages | Python, C, C++, JavaScript, SQL |
-| AI & ML | PyTorch, TensorFlow, XGBoost, LightGBM, CatBoost, computer vision, NLP |
+| AI & ML | Machine learning, deep learning, PyTorch, TensorFlow, XGBoost, LightGBM, CatBoost, computer vision, NLP, SHAP |
+| Mathematical foundations | Probability and statistics |
 | Application development | Flutter, Flask, FastAPI, Node.js |
 | Data & storage | Firebase, MongoDB, PostgreSQL, SQLite |
-| Engineering tools | Git, GitHub, Android Studio |
+| DevOps & version control | Git, GitHub, Docker, GitHub Actions, CI/CD fundamentals |
+| Engineering tools | Android Studio |
+| Domain studies | Financial technology (FinTech), mainframe computing |
+
+<details>
+<summary><strong>Recent coursework and learning</strong></summary>
+
+- DevOps, Git and GitHub, and Docker
+- Machine learning and deep learning
+- Probability and statistics
+- FinTech and mainframe computing
+
+These topics reflect completed coursework and recent learning, rather than claims of professional certification or enterprise production experience.
+
+</details>
 
 ## Research & innovation
 
@@ -103,6 +120,7 @@ Smart IoT-Based Bi-Directional Retractable Solar Tracking System — Indian pate
 - Selected among the top 20 teams out of 450 at GDG Hackoverse
 - Qualified for Smart India Hackathon — Internal Round 2
 - Second place in a campus hackathon
+- Artificial Intelligence & Python certification from Skill Level (May–June 2025)
 
 ---
 
