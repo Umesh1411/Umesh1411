@@ -23,6 +23,12 @@ I am a Computer Science (Data Science) undergraduate who enjoys turning data and
 
 **Open to internships:** Data Science · Machine Learning · AI Engineering · Software Engineering · FinTech / Banking Technology.
 
+<div align="center">
+
+<img src="assets/engineering-flow.svg" width="100%" alt="My engineering approach: explore data, build models, engineer systems, measure impact">
+
+</div>
+
 ## 🚀 Featured projects
 
 <table>
@@ -72,6 +78,25 @@ I am a Computer Science (Data Science) undergraduate who enjoys turning data and
 <p>Campus sustainability and digital-twin simulation prototype.</p>
 <p><img alt="Simulation" src="https://img.shields.io/badge/Simulation-AD6D14?style=flat-square"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2563D1?style=flat-square"></p>
 <a href="https://github.com/Umesh1411/carbontwin"><img alt="Explore CarbonTwin" src="https://img.shields.io/badge/Explore%20project-%E2%86%92-AD6D14?style=for-the-badge"></a>
+</td>
+</tr>
+</table>
+
+### More engineering projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img alt="ENTERPRISE FINTECH" src="https://img.shields.io/badge/ENTERPRISE%20FINTECH-0F766E?style=flat-square">
+<h3>MSME LoanGuard</h3>
+<p>COBOL batch processing, GST reconciliation, asset-quality rules and a React operational dashboard.</p>
+<a href="https://github.com/Umesh1411/Loanguard_Mainframe"><img alt="Explore LoanGuard" src="https://img.shields.io/badge/Explore%20project-%E2%86%92-0F766E?style=for-the-badge"></a>
+</td>
+<td width="50%" valign="top">
+<img alt="DEVOPS ENGINEERING" src="https://img.shields.io/badge/DEVOPS%20ENGINEERING-4F46E5?style=flat-square">
+<h3>Customer Account Microservice</h3>
+<p>IBM capstone coursework: Flask REST API, PostgreSQL, CI tests and Docker/Tekton tooling.</p>
+<a href="https://github.com/Umesh1411/devops-capstone-project"><img alt="Explore DevOps" src="https://img.shields.io/badge/Explore%20project-%E2%86%92-4F46E5?style=for-the-badge"></a>
 </td>
 </tr>
 </table>
